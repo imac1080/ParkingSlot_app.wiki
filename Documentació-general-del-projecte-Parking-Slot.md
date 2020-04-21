@@ -10,6 +10,8 @@
 
 # Diagrama de desplegament
 
+- En procés
+
 # Especificacions no funcional
 - Hem acordat fer aquest projecte amb un Framework de Cordova que està definit com a Ionic. Ho hem decidit per diferents raons:
 
