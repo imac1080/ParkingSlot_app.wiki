@@ -12,7 +12,7 @@
 
 - En procés
 
-# Especificacions no funcional 📋 
+# Especificacions no funcionals 📋 
 - Hem acordat fer aquest projecte amb un Framework de Cordova que està definit com a Ionic. Ho hem decidit per diferents raons:
 
 - Per una banda, en l'antic projecte es va utilitzar diferentes tecnologies, en el que vam poder observar i interioritzar el seu funcionament, i aquest fet ens ha impulsat i ajudat en la creació del projecte actual.
