@@ -10,7 +10,7 @@
 
 # Diagrama de desplegament 📉 
 
-#### En procés
+- #### En procés
 
 # Especificacions no funcionals 📋 
 #### Hem acordat fer aquest projecte amb un Framework de Cordova que està definit com a Ionic. Ho hem decidit per diferents raons:
@@ -28,6 +28,6 @@ Per últim, remarcar que volem seguir treballant i descobrint el funcionament d'
 
 # Wireframes 📱 
 
-#### En proces
+- #### En proces
 
 https://www.figma.com/file/bMLondYlwd0AY4ie8fXV4Z/Untitled?node-id=0%3A1
