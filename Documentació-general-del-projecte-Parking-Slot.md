@@ -10,7 +10,7 @@
 
 # Diagrama de desplegament 📉 
 
-- En procés
+#### En procés
 
 # Especificacions no funcionals 📋 
 #### Hem acordat fer aquest projecte amb un Framework de Cordova que està definit com a Ionic. Ho hem decidit per diferents raons:
@@ -27,5 +27,7 @@ Per últim, remarcar que volem seguir treballant i descobrint el funcionament d'
 - Per finalitzar, utilitzarem Nodejs i Express per crear la nostre api, ja que coneixem el seu funcionament per la creació de l'antic projecte, i se'ns fa més còmode a l'hora de crear-la i utilitzar-la. La desplegarem sobre Heroku, per profunditzar més en el seu funcionament i per ser gratuït. Cal remarcar, que prèviament s'ha realitzat una petita recerca sobre AWS que és Amazon Web Services, però hem vist que era una mica complicat i hi havia moltes restriccions.
 
 # Wireframes 📱 
+
+#### En proces
 
 https://www.figma.com/file/bMLondYlwd0AY4ie8fXV4Z/Untitled?node-id=0%3A1
