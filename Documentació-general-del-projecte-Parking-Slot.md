@@ -10,7 +10,7 @@
 
 # Diagrama de desplegament 📉 
 
-- #### En procés
+https://ibb.co/MgLcLJ7
 
 # Especificacions no funcionals 📋 
 #### Hem acordat fer aquest projecte amb un Framework de Cordova que està definit com a Ionic. Ho hem decidit per diferents raons:
