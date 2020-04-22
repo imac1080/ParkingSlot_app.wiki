@@ -10,7 +10,8 @@
 
 # Diagrama de desplegament 📉 
 
-https://fotos.subefotos.com/284e8275b52ee24b2752106b87b302a5o.png
+![](https://i.ibb.co/Fht5tdz/Captura.png)
+
 
 # Especificacions no funcionals 📋 
 #### Hem acordat fer aquest projecte amb un Framework de Cordova que està definit com a Ionic. Ho hem decidit per diferents raons:
