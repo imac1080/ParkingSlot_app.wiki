@@ -1,4 +1,4 @@
-# Definició de les diferents especificacions que tindrà l'aplicació
+## Definició de les diferents especificacions que tindrà l'aplicació
 
 - #### Un login de l'aplicació
 - #### Verificació amb token
