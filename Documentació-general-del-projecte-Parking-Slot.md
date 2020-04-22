@@ -10,7 +10,7 @@
 
 # Diagrama de desplegament 📉 
 
-![](https://i.ibb.co/Fht5tdz/Captura.png)
+![](https://i.ibb.co/gv6pS5k/Captura.png)
 
 
 # Especificacions no funcionals 📋 
