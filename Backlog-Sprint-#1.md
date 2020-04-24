@@ -8,7 +8,7 @@
 - Fer les conexions pertinents per a conectar el login amb la Api (4h)
 - Estructurar la base da dades (3h)
 ##  | Jonatan Valle | 20h
-- Preracion de enterno (Instalar NodeJs, Ionic, Moongo, API, Heroku) (3h)
+- Preracion de enterno (Instalar NodeJs, Ionic, Moongo, API, Heroku) (3h) ✅ 
 - Creació de la API. Metodes, comprobacions amb el postman, rutes generiques.(6h)
 - Fer les conexions amb Moongo de la API (4h)
 - Pujar tot a heroku i comprobar funcionament (4h)
