@@ -11,5 +11,5 @@
 - Preracion de enterno (Instalar NodeJs, Ionic, Moongo, API, Heroku) (3h) ✅ 
 - Creació de la API. Metodes, comprobacions amb el postman, rutes generiques.(6h) ✅ 
 - Fer les conexions amb Moongo de la API (4h) ✅ 
-- Pujar tot a heroku i comprobar funcionament (4h)
+- Pujar tot a heroku i comprobar funcionament (4h) ✅ 
 - Posar token a la api (3h)
