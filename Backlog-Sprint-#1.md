@@ -5,7 +5,7 @@
 - Disseny aplicació figma (3h) ✅ 
 - Crear aplicació ionic (2h) ✅ 
 - Crear login en ionic (5h) ✅ 
-- Fer les conexions pertinents per a conectar el login amb la Api (4h)
+- Fer les conexions pertinents per a conectar el login amb la Api (4h) ✅
 - Estructurar la base da dades (3h)
 ##  | Jonatan Valle | 20h
 - Preparacio de entorn (Instalar NodeJs, Ionic, Moongo, API, Heroku) (3h) ✅ 
