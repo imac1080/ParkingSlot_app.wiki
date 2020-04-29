@@ -3,8 +3,8 @@
 ##  | Daniel Vaquer | 20h
 
 ##  | Jonatan Valle | 20h
-- Millorar disseny pagina login (2h)
-- Fer pagina de registre (4h)
-- Donar funcionalitat a la pagina de registre amb la API (4h) 
-- Donar funcionalitat al token a l'hora de fer peticions a la API (5h)
-- Crear pagina en blanc per quan fem el login correctamente, cercar documentació en ionic per fer menu lateral, cercar documentació en ionic per veure quins componentes de UI ens ofereix per estructurar la nostra App y omplir el nostre menu lateral. (5h)  
+- Millorar disseny pàgina login (2h)
+- Fer pàgina de registre (4h)
+- Donar funcionalitat a la pàgina de registre amb l'API (4h) 
+- Donar funcionalitat al token a l'hora de fer peticions a l'API (5h)
+- Crear pàgina en blanc per quan fem el login correctament, cercar documentació en ionic per fer menú lateral, cercar documentació en ionic per veure quins components de UI ens ofereix per estructurar la nostra App y omplir el nostre menú lateral.(5h)  
